@@ -1,5 +1,5 @@
-name = "iran-news-rss"
-main = "src/index.js"
+# wrangler.toml
+name = 'iran-news-agencies-worker'
 compatibility_date = "2026-08-08"
 
 [observability]
